@@ -10,3 +10,7 @@ __pycache__/
 .Desktop.ini
 Thumbs.db
 desktop.ini
+ilovepdf-word-to-pdf/
+ilovepdf-word-to-pdf*\
+ilovepdf-word-to-pdf (1)/
+ilovepdf-word-to-pdf (1)/*

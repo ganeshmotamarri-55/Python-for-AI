@@ -1,0 +1,11 @@
+name = input("Name: ")
+city = input("City: ")
+course = input("Course: ")
+age = int(input("Age: "))
+
+print("\nRegistration Summary")
+print("Name:", name)
+print("City:", city)
+print("Course:", course)
+print("Age:", age)
+print("Age next year:", age + 1)

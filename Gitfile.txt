@@ -1,0 +1,16 @@
+$gitPath = "C:\Program Files\Git\cmd"
+$currentPath = [Environment]::GetEnvironmentVariable("Path", "User")
+if ($currentPath -notlike "*$gitPath*") {
+    [Environment]::SetEnvironmentVariable("Path", "$currentPath;$gitPath", "User")
+}
+$env:Path += ";$gitPath"
+
+
+gh
+
+$ghPath = "C:\Program Files\GitHub CLI\"
+$currentPath = [Environment]::GetEnvironmentVariable("Path", "User")
+if ($currentPath -notlike "*$ghPath*") {
+    [Environment]::SetEnvironmentVariable("Path", "$currentPath;$ghPath", "User")
+}
+$env:Path += ";$ghPath"
