@@ -1,0 +1,12 @@
+yolo11n.pt
+.venv/
+.env
+__pycache__/
+*.pyc
+.vscode/
+*.pt
+*.code-workspace
+.DS_Store
+.Desktop.ini
+Thumbs.db
+desktop.ini
